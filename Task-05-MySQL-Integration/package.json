@@ -1,0 +1,19 @@
+{
+  "name": "task-05-mysql-integration",
+  "version": "1.0.0",
+  "description": "User Management REST API with MySQL Integration",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["nodejs", "express", "mysql", "rest-api", "crud"],
+  "author": "Rohan Chavan",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
